@@ -113,74 +113,75 @@
   <main>
     <header>
       <h1>Inbounder Privacy Policy</h1>
-      <p class="updated">Last Updated: October 2, 2026</p>
-      <p>This Privacy Policy explains how Inbounder ("we", "our", or "the App") handles your information.</p>
-      <p class="lead">We prioritize user privacy by strictly limiting the data we handle and partnering only with trusted services to support the App.</p>
+      <p class="updated">Last Updated: December 6, 2026</p>
+      <p>This Privacy Policy explains how <strong>Inbounder</strong> (for iOS, iPadOS, watchOS, and CarPlay) and <strong>Inbounder Pro</strong> (for macOS) (collectively, "we", "our", or "the App"), published by Intellirush, handle your information.</p>
+      <p class="lead">We prioritize user privacy by requiring zero account registration, collecting only the minimum technical data needed to power real-time flight tracking and alerts, and never selling personal information.</p>
     </header>
 
     <section>
-      <h2>1. Account & Personal Information</h2>
+      <h2>1. Account &amp; Personal Information</h2>
       <ul>
-        <li><strong>No Account Creation:</strong> You are not required to create an account, register, or provide direct personal identifiers (such as your name, email, or telephone number) to use the App.</li>
-        <li><strong>No Direct Sale of Data:</strong> We do not sell, rent, or trade your personal data to data brokers or unrelated third parties.</li>
+        <li><strong>No Account Creation:</strong> You are not required to create an account, sign in, or provide direct personal identifiers (such as your name, email address, or phone number) to use the App.</li>
+        <li><strong>No Sale of Personal Data:</strong> We do not sell, rent, or trade user data to data brokers or unrelated third parties.</li>
       </ul>
     </section>
 
     <section>
-      <h2>2. Location Information</h2>
-      <p>To calculate and display overhead aircraft and transit relative to your position, the App requires access to geographic coordinates:</p>
+      <h2>2. Location Information &amp; Cloud Geofencing</h2>
+      <p>To display nearby aircraft and compute distance, compass bearing, 3D Closest Point of Approach (CPA), and horizon look-up elevation angles, the App uses geographic coordinates that you provide via <em>While Using the App</em> Location Services or a manually selected airport/city override:</p>
       <ul>
-        <li><strong>On-Device Processing:</strong> When Location Services are enabled, your device’s latitude and longitude are utilized strictly to calculate distance, bearing, and look-up elevation angles.</li>
-        <li><strong>No Location Logging:</strong> Your location data is processed ephemerally. We do not maintain historical logs of your movements, store your GPS coordinates in a persistent user profile, or associate your location with an identifiable device profile.</li>
-        <li><strong>Location Presets:</strong> Any custom saved locations (such as presets for home or work) are stored locally on your device and are never transmitted to an external analytics database.</li>
+        <li><strong>Foreground Radar Queries:</strong> While using the App, Companion Apple Watch app, CarPlay interface, or Widgets, regional bounding-box coordinates are sent to the Intellirush Cloud Backend to retrieve nearby aircraft telemetry. The App never requests <em>"Always"</em> background GPS tracking and does not record historical movement trails of your device.</li>
+        <li><strong>Server-Monitored Alerts, Live Activities &amp; Widgets:</strong> If you enable 24/7 Background Push Alerts, Closest Approach Push-to-Start Live Activities, or Home Screen / Lock Screen / Desktop Widgets, the App syncs your active monitored coordinate (your latest synced location or chosen Location Override), alert radius, active aircraft filter rules, and a pseudonymous app-scoped device identifier (<code>identifierForVendor</code> on iOS/iPadOS or a randomly generated app UUID on macOS and Widgets) to the Intellirush Cloud Backend. This record is used strictly to evaluate approaching flights and deliver push updates—it is never linked to your personal identity or used for cross-app tracking, and is overwritten when your monitored location changes or unregistered when you disable alerts or remove widgets.</li>
+        <li><strong>Saved Locations &amp; iCloud Sync:</strong> Custom location overrides and recent proximity notification logs are stored locally on your device (shared across the App, Widgets, and Apple Watch via Apple App Groups and WatchConnectivity) and synced privately across your own Apple devices signed into the same Apple Account using Apple's encrypted <strong>iCloud Key-Value Storage</strong> (<code>NSUbiquitousKeyValueStore</code>).</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. Push Notifications</h2>
-      <p>If you choose to receive alerts when a vehicle enters your proximity:</p>
+      <h2>3. Push Notifications, Live Activities &amp; Widget Tokens</h2>
+      <p>When you opt in to proximity notifications, Live Activities, or push-updated widgets:</p>
       <ul>
-        <li><strong>Device Tokens:</strong> The App requests an anonymous Apple Push Notification service (APNs) device token generated by your operating system.</li>
-        <li><strong>Scope of Use:</strong> This token is used solely to route overhead notifications to your device. It contains no personal information and is not linked to your identity.</li>
+        <li><strong>Apple Push Tokens:</strong> The App registers Apple Push Notification service (APNs) device tokens, ActivityKit Push-to-Start and Live Activity push tokens (for Follow Flight and Closest Point of Approach countdowns on Lock Screen and Dynamic Island), and WidgetKit push tokens with the Intellirush Cloud Backend.</li>
+        <li><strong>Scope of Use &amp; Removal:</strong> Push tokens contain no personal information and are used exclusively to deliver flight alerts, Live Activity updates, and widget refreshes. Turning off Background Alerts or CPA Live Activities—or removing all Inbounder widgets—automatically unregisters the corresponding tokens from our backend.</li>
       </ul>
     </section>
 
     <section>
-      <h2>4. Advertising and Tracking (Google AdMob)</h2>
-      <p>To support ongoing development and keep the App accessible, we display advertisements provided by Google AdMob.</p>
+      <h2>4. Advertising, Consent &amp; Tracking (iOS/iPadOS Free Tier Only)</h2>
+      <p>To support ongoing development, the free version of Inbounder on iOS and iPadOS displays a compact native advertisement provided by <strong>Google AdMob</strong>. <strong>Inbounder Pro on macOS, Apple Watch, CarPlay, Widgets, and iOS/iPadOS devices with the Inbounder Pro one-time unlock do not initialize advertising SDKs or request ads.</strong></p>
       <ul>
-        <li><strong>Data Collected by AdMob:</strong> When ads are served, Google AdMob may automatically collect certain device information, including your device's advertising identifier (Apple IDFA or Google Advertising ID), IP address, general coarse location (derived from IP address), device model, operating system version, and ad interaction metrics.</li>
-        <li><strong>App Tracking Transparency (ATT):</strong> On iOS 14.5 and later, we ask for your permission before accessing your Advertising Identifier (IDFA) to deliver personalized ads or track your activity across apps and websites owned by other companies. If you decline ("Ask App not to Track"), your IDFA will not be used, and you will receive non-personalized, contextual advertisements instead.</li>
-        <li><strong>Ad Personalization & Opt-Out:</strong> You can manage or reset your advertising identifier and opt out of interest-based ads anytime through your device settings:
-          <ul>
-            <li><strong>iOS:</strong> Go to <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em> or <em>Apple Advertising</em>.</li>
-            <li><strong>Android:</strong> Go to <em>Settings &gt; Privacy &gt; Ads</em>.</li>
-          </ul>
-        </li>
-        <li><strong>Google Privacy Policy:</strong> For more details on how Google processes ad data, please review the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising &amp; Privacy Policy</a>.</li>
+        <li><strong>Data Collected by Google AdMob:</strong> When ads are active on the iOS/iPadOS free tier, the Google Mobile Ads SDK and Google User Messaging Platform (UMP) SDK may collect device and diagnostic signals—including IP address (which may be used to estimate coarse location), device/OS information, ad display and interaction metrics, crash/performance diagnostics, and, <em>only if you grant permission</em>, your Apple Identifier for Advertisers (IDFA).</li>
+        <li><strong>Regional Consent (UMP) &amp; App Tracking Transparency (ATT):</strong> Where required by law (including the EEA, UK, and Switzerland), we present Google's certified consent form before requesting ads, and you can review or update your choices anytime in <em>Settings &gt; Privacy Options</em> inside the App. On iOS/iPadOS, we also request permission via Apple's App Tracking Transparency prompt before AdMob may access your IDFA. If you select <em>"Ask App Not to Track"</em>, your IDFA is inaccessible and only non-personalized or contextual ads are served.</li>
+        <li><strong>Managing Your Device Ad Preferences:</strong> On iPhone or iPad, you can manage tracking permissions anytime in <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em> and <em>Settings &gt; Privacy &amp; Security &gt; Apple Advertising</em>, or remove all advertisements permanently by unlocking <strong>Inbounder Pro</strong>.</li>
+        <li><strong>Google Privacy Policy:</strong> For details on how Google handles advertising data, review the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising &amp; Privacy Policy</a>.</li>
       </ul>
     </section>
 
     <section>
-      <h2>5. Telemetry Feeds & Third-Party APIs</h2>
-      <p>The App queries publicly available flight and transit telemetry feeds (such as ADS-B aggregators) to retrieve real-time vehicle positions. These queries request data for geographic bounding boxes and do not transmit your identity, advertising ID, or personal data to external telemetry providers.</p>
+      <h2>5. In-App Purchases</h2>
+      <p>On iOS and iPadOS, the optional <strong>Inbounder Pro</strong> one-time unlock is processed directly by Apple via <strong>StoreKit 2</strong>. We do not collect, process, or have access to your payment card details, billing address, or Apple Account credentials.</p>
     </section>
 
     <section>
-      <h2>6. Children’s Privacy</h2>
-      <p>The App does not knowingly collect, solicit, or track personal information from children under the age of 13. If you believe an underage child has provided personal information through our advertising partner or support channels, please contact us immediately to remove it.</p>
+      <h2>6. Aviation Telemetry &amp; Map Services</h2>
+      <p>The Intellirush Cloud Backend aggregates commercial flight schedules, airport metadata, and live ADS-B aircraft positions (including aviation data licensed from <strong>AirLabs</strong>), and the App renders interactive maps using <strong>Apple Maps (MapKit)</strong>. Queries to upstream aviation telemetry providers cover regional airspace and flight identifiers only and never include your device push tokens, advertising identifiers, or personal information.</p>
     </section>
 
     <section>
-      <h2>7. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last Updated" date.</p>
+      <h2>7. Children’s Privacy</h2>
+      <p>The App does not knowingly collect, solicit, or track personal information from children under the age of 13 (or the applicable minimum age in your jurisdiction). If you believe a child has submitted personal information to us via support channels, please contact us so we can promptly delete it.</p>
     </section>
 
     <section>
-      <h2>8. Contact Us</h2>
-      <p>If you have any questions or feedback regarding this Privacy Policy, please contact us:</p>
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy periodically to reflect new features or regulatory requirements. Material updates will be posted on this page with a revised "Last Updated" date.</p>
+    </section>
+
+    <section>
+      <h2>9. Contact Us</h2>
+      <p>If you have questions or requests regarding this Privacy Policy or your data, please contact us:</p>
       <ul>
         <li><strong>Email:</strong> <a href="mailto:support@intellirush.com">support@intellirush.com</a></li>
+        <li><strong>Support Guide:</strong> <a href="https://support.intellirush.com">support.intellirush.com</a></li>
       </ul>
     </section>
   </main>
