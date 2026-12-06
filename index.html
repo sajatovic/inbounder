@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Intellirush Inbounder — Support & User Guide</title>
+    <title>Intellirush Inbounder — Support &amp; User Guide</title>
     <style>
         :root {
             --primary: #0A84FF;
@@ -129,7 +129,7 @@
         .subtitle {
             font-size: 1.15rem;
             color: var(--text-secondary);
-            max-width: 640px;
+            max-width: 660px;
             margin: 0 auto 24px;
             font-weight: 400;
         }
@@ -486,7 +486,7 @@
                 Intellirush Cloud Network Active
             </div>
             <h1>Intellirush Inbounder</h1>
-            <p class="subtitle">Real-time overhead air traffic tracking, horizon look-up perspective, and proximity geofencing powered by the dedicated Intellirush Backend.</p>
+            <p class="subtitle">Real-time overhead air traffic radar, 3D Closest Point of Approach countdowns, horizon look-up guidance, and proximity alerts across iPhone, iPad, Mac, Apple Watch, Widgets, and CarPlay.</p>
             <div class="header-actions">
                 <a href="https://www.intellirush.com" target="_blank" rel="noopener" class="contact-action primary">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -521,11 +521,11 @@
 
         <!-- Quick Jump Navigation -->
         <div class="nav-chips">
-            <a href="#overview" class="nav-chip">🛫 Overview & Backend</a>
-            <a href="#radar" class="nav-chip">🎯 Radar & Horizon Gauge</a>
-            <a href="#notifications" class="nav-chip">🔔 Geofencing & Push Alerts</a>
+            <a href="#overview" class="nav-chip">🛫 Overview &amp; Ecosystem</a>
+            <a href="#radar" class="nav-chip">🎯 Radar, CPA &amp; Replay</a>
+            <a href="#notifications" class="nav-chip">🔔 Geofencing &amp; Push Alerts</a>
             <a href="#filters" class="nav-chip">🔍 Airspace Filters</a>
-            <a href="#settings" class="nav-chip">⚙️ Preferences & Display</a>
+            <a href="#settings" class="nav-chip">⚙️ Preferences &amp; macOS</a>
             <a href="#pro" class="nav-chip">💎 Inbounder Pro</a>
             <a href="#troubleshooting" class="nav-chip">🛠️ Troubleshooting</a>
         </div>
@@ -534,31 +534,31 @@
         <section id="overview">
             <div class="section-header">
                 <div class="section-icon">🛫</div>
-                <h2>General Overview & Architecture</h2>
+                <h2>General Overview &amp; Architecture</h2>
             </div>
 
             <details class="faq-item" open>
                 <summary>What is Intellirush Inbounder?</summary>
                 <div class="answer">
-                    <p><strong>Intellirush Inbounder</strong> is a native iOS, iPadOS, and macOS real-time overhead flight tracking and spatial radar application. It monitors the airspace directly above you or any designated map center, alerting you the moment an aircraft enters your proximity radius or passes directly overhead.</p>
-                    <p>Featuring live vector radar, airline operator identification, aircraft model telemetry, and an intuitive <strong>Horizon Look-Up Perspective Gauge</strong>, Inbounder lets aviation enthusiasts and spotters identify flights overhead in seconds.</p>
-                    <p>For more details, product updates, and platform documentation, visit <a href="https://www.intellirush.com" target="_blank" rel="noopener"><strong>www.intellirush.com</strong></a>.</p>
+                    <p><strong>Inbounder</strong> (iPhone, iPad, Apple Watch, and CarPlay) and <strong>Inbounder Pro</strong> (macOS) form a native Apple-ecosystem overhead flight radar and arrival coordination suite. The app monitors live air traffic above your current location or any pinned airport or city worldwide, alerting you when aircraft enter your proximity zone or approach their closest 3D pass overhead.</p>
+                    <p>With live MapKit vector radar, typographic airline IATA/ICAO code badges, aircraft model telemetry, <strong>3D Closest Point of Approach (CPA)</strong> countdowns, <strong>Airspace Replay</strong>, and an intuitive <strong>Horizon Look-Up Perspective Gauge</strong>, Inbounder lets aviation spotters and airport pickup drivers identify flights in seconds.</p>
+                    <p>For product news and platform updates, visit <a href="https://www.intellirush.com" target="_blank" rel="noopener"><strong>www.intellirush.com</strong></a>.</p>
                 </div>
             </details>
 
             <details class="faq-item" open>
-                <summary>How does the tracking engine work? (Intellirush Backend)</summary>
+                <summary>How does the tracking engine work? (Intellirush Cloud Backend)</summary>
                 <div class="answer">
-                    <p>Inbounder connects directly to the high-performance <strong>Intellirush Cloud Backend</strong>. Built and operated by Intellirush, our cloud engine continuously ingests and aggregates high-throughput live ADS-B, transponder, and radar telemetry streams in real time.</p>
+                    <p>Inbounder connects directly to the <strong>Intellirush Cloud Backend</strong>, which aggregates live ADS-B, transponder, and commercial flight schedule feeds in real time.</p>
                     <ul>
-                        <li><strong>Zero Configuration Required:</strong> No API keys, credentials, or third-party accounts needed. Tracking is immediate upon opening the app.</li>
-                        <li><strong>Sub-Second Precision:</strong> High-frequency telemetry updates with minimal latency.</li>
-                        <li><strong>Server-Side Spatial Indexing:</strong> Aircraft bounding boxes and proximity thresholds are computed server-side, preserving your device's battery life and cellular data.</li>
-                        <li><strong>24/7 Cloud Geofence Monitoring:</strong> The Intellirush cloud backend continuously tracks your geofence and dispatches background Apple Push Notifications (APNs) even when Inbounder is closed.</li>
+                        <li><strong>Zero Configuration Required:</strong> No API keys, credentials, or user accounts needed. Live tracking works immediately upon launch.</li>
+                        <li><strong>Smooth Kinematic Projection:</strong> Live telemetry updates combine with heading and ground-speed interpolation for fluid aircraft motion while conserving battery life.</li>
+                        <li><strong>Server-Side Spatial Indexing:</strong> Regional bounding boxes, proximity alerts, WidgetKit push refreshes, and ActivityKit Live Activity updates are coordinated server-side to minimize cellular data and background energy usage.</li>
+                        <li><strong>24/7 Cloud Geofence &amp; CPA Monitoring:</strong> When enabled, the Intellirush Cloud Backend monitors your active alert zone around the clock and dispatches Apple Push Notifications (APNs) and Push-to-Start Live Activities even while your iPhone is locked.</li>
                     </ul>
                     <div class="callout tip">
                         <span class="callout-icon">💡</span>
-                        <div><strong>High-Availability Infrastructure:</strong> The dedicated Intellirush Cloud Backend provides reliable, continuous flight tracking with zero rate limiting and no user credentials required. Learn more at <a href="https://www.intellirush.com" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline; font-weight: 600;">www.intellirush.com</a>.</div>
+                        <div><strong>Apple Ecosystem Support:</strong> Includes Home Screen, Lock Screen, StandBy, and macOS Desktop widgets, Dynamic Island Live Activities, an Apple Watch radar &amp; compass app, and hands-free Apple CarPlay support for airport passenger pickups.</div>
                     </div>
                 </div>
             </details>
@@ -566,49 +566,73 @@
             <details class="faq-item">
                 <summary>What types of aircraft can I track?</summary>
                 <div class="answer">
-                    <p>Intellirush Inbounder tracks all transponder-equipped aircraft in active airspace, including:</p>
+                    <p>Inbounder tracks transponder-equipped aircraft in active airspace, including:</p>
                     <ul>
-                        <li><strong>Commercial Airliners:</strong> Major passenger carriers worldwide with airline logos and origin/destination city pairs.</li>
-                        <li><strong>Cargo & Logistics:</strong> Dedicated airfreight carriers (FedEx, UPS, DHL, Atlas Air, etc.).</li>
-                        <li><strong>Regional & Commuter:</strong> Embraer E-Jets, Bombardier CRJ, and ATR turboprops.</li>
-                        <li><strong>General Aviation:</strong> Private jets, business aircraft, and single/twin-engine propeller planes.</li>
-                        <li><strong>Helicopters & Specialized Aircraft:</strong> Civil rotorcraft and law enforcement/emergency air medical flights.</li>
+                        <li><strong>Commercial Airliners:</strong> Passenger carriers worldwide with airline IATA/ICAO code badges and origin/destination airport pairs.</li>
+                        <li><strong>Cargo &amp; Logistics:</strong> Dedicated airfreight operators (FedEx, UPS, DHL, Cargojet, Atlas Air, and more).</li>
+                        <li><strong>Regional &amp; Commuter:</strong> Embraer E-Jets, Bombardier CRJ, De Havilland Dash 8, and ATR turboprops.</li>
+                        <li><strong>General Aviation:</strong> Business jets, private aircraft, and piston/turboprop planes.</li>
+                        <li><strong>Helicopters &amp; Specialized Aircraft:</strong> Civil rotorcraft, air medical, and public-safety flights.</li>
                     </ul>
                 </div>
             </details>
         </section>
 
-        <!-- SECTION 2: Radar & Horizon Gauge -->
+        <!-- SECTION 2: Radar, CPA & Replay -->
         <section id="radar">
             <div class="section-header">
                 <div class="section-icon">🎯</div>
-                <h2>Radar, Telemetry & Horizon Gauge</h2>
+                <h2>Radar, 3D Closest Approach &amp; Replay</h2>
             </div>
 
             <details class="faq-item">
                 <summary>What is the Horizon Look-Up Perspective Gauge?</summary>
                 <div class="answer">
-                    <p>The <strong>Horizon Look-Up Perspective Gauge</strong> solves the age-old question: <em>"Where exactly do I look in the sky?"</em></p>
-                    <p>By calculating the aircraft's altitude, your elevation, and the exact slant range distance between you and the aircraft, Inbounder plots an elevation arc from <strong>0° (Horizon)</strong> to <strong>90° (Directly Overhead / Zenith)</strong> with practical, plain-English observation guidance:</p>
+                    <p>The <strong>Horizon Look-Up Perspective Gauge</strong> answers the question: <em>"Where in the sky should I look?"</em></p>
+                    <p>Using the aircraft's altitude, your elevation, and 3D slant-range distance, Inbounder plots an elevation arc from <strong>0° (Horizon)</strong> to <strong>90° (Directly Overhead / Zenith)</strong> with clear observation guidance:</p>
                     <ul>
                         <li><strong>0° – 15°:</strong> <em>"Look straight towards the horizon"</em></li>
                         <li><strong>15° – 45°:</strong> <em>"Look slightly above treeline / rooftops"</em></li>
                         <li><strong>45° – 75°:</strong> <em>"Look high into the sky"</em></li>
                         <li><strong>75° – 90°:</strong> <em>"Directly Overhead — look straight up!"</em></li>
                     </ul>
-                    <p>The gauge also displays real-time compass heading, slant range distance, and approach angle indicators so you can spot aircraft effortlessly.</p>
+                    <p>On iPhone and Apple Watch, the Overhead Compass view also provides live bearing alignment so you can turn directly toward the approaching aircraft.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How do 3D Closest Point of Approach (CPA) Countdowns work?</summary>
+                <div class="answer">
+                    <p>Inbounder continuously solves 3D velocity vectors (ground track, speed, altitude, and vertical rate) for nearby flights to predict the exact moment an aircraft will reach its <strong>Closest Point of Approach (CPA)</strong> within your alert radius:</p>
+                    <ul>
+                        <li><strong>Configurable Lead Window:</strong> Choose a <strong>60-, 75-, or 90-second</strong> countdown horizon in Settings.</li>
+                        <li><strong>Dynamic Island &amp; Lock Screen Live Activity (iOS Pro):</strong> Automatically surfaces a live countdown with predicted miss distance, compass direction, altitude, and look-up angle—even when your iPhone is locked via ActivityKit Push-to-Start—and dismisses automatically shortly after the aircraft passes.</li>
+                        <li><strong>macOS Menu Bar Countdown:</strong> Displays a live second-by-second countdown directly in the macOS menu bar during an active approach window.</li>
+                        <li><strong>CPA Approach Monitor Widget:</strong> Track upcoming 3D passes right from your iOS Home Screen, Lock Screen, StandBy display, or macOS Desktop.</li>
+                    </ul>
                 </div>
             </details>
 
             <details class="faq-item">
                 <summary>What data is shown on the Aircraft Telemetry Card?</summary>
                 <div class="answer">
-                    <p>Selecting any flight in the airspace opens a comprehensive telemetry card containing:</p>
+                    <p>Selecting any aircraft pin opens a detailed telemetry card containing:</p>
                     <ul>
-                        <li><strong>Flight Identification:</strong> Operating carrier logo, flight callsign (e.g. DL142, UA882), and registered aircraft model (e.g. Airbus A350-900, Boeing 787-9 Dreamliner).</li>
-                        <li><strong>Route & Progress:</strong> Origin airport code (IATA/ICAO), destination airport code, distance remaining, and visual route progress bar.</li>
-                        <li><strong>Live Flight Dynamics:</strong> Real-time altitude (feet or meters), ground speed (knots or km/h), vertical ascent/descent rate, and true magnetic heading.</li>
-                        <li><strong>Spatial Proximity:</strong> Ground distance to your location, 3D slant range, and horizon elevation angle.</li>
+                        <li><strong>Flight Identification:</strong> Airline code badge and operator name, commercial flight designator / ATC callsign, tail registration, and aircraft model (e.g. Airbus A350-900, Boeing 787-9).</li>
+                        <li><strong>Route &amp; Progress:</strong> Origin and destination airport codes and cities, remaining distance, estimated arrival countdown, and visual route progress.</li>
+                        <li><strong>Live Flight Dynamics:</strong> Real-time altitude (feet or meters), ground speed (mph/kts or km/h), vertical climb/descent rate, and heading.</li>
+                        <li><strong>Spatial Proximity &amp; Follow Mode:</strong> Ground distance, 3D slant range, horizon look-up elevation angle, and one-tap <strong>Follow Flight</strong> camera &amp; Live Activity tracking (with Inbounder Pro on iOS, or built in on macOS).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How do Airspace Replay, Apple Watch, and CarPlay work?</summary>
+                <div class="answer">
+                    <ul>
+                        <li><strong>Airspace Replay:</strong> Rewind recent airspace history around your monitored location with rendered flight trajectories, scrubbing, and variable playback speed controls (included in Inbounder Pro on iOS/iPadOS and built into Inbounder Pro on Mac).</li>
+                        <li><strong>Apple Watch Companion:</strong> View nearby flights, a live radar map, compass bearing guidance, and watch face complications synced from your iPhone or fetched directly over Wi-Fi/LTE.</li>
+                        <li><strong>Apple CarPlay (Airport Pickup &amp; Arrival Coordination):</strong> Designed for drivers waiting in airport cell-phone lots or picking up arriving passengers—safely check inbound flight ETA, distance, and approach status on your vehicle's CarPlay display without handling your iPhone.</li>
                     </ul>
                 </div>
             </details>
@@ -618,17 +642,17 @@
         <section id="notifications">
             <div class="section-header">
                 <div class="section-icon">🔔</div>
-                <h2>Geofencing & Smart Alerts</h2>
+                <h2>Geofencing &amp; Smart Alerts</h2>
             </div>
 
             <details class="faq-item">
-                <summary>How does the Alert Radius (Geofence) work?</summary>
+                <summary>How does the Alert Radius &amp; Location Override work?</summary>
                 <div class="answer">
-                    <p>You can define an alert radius around your location (from 1 km / 1 mile up to 100+ km / 60+ miles). The app renders an interactive geofence boundary ring on the radar map.</p>
-                    <p>You can configure whether this radius centers on:</p>
+                    <p>In Settings, you can configure your proximity notification radius to <strong>5 km (3 mi)</strong>, <strong>10 km (6 mi)</strong>, or <strong>15 km (9 mi)</strong>, rendered as a geofence ring on the radar map (while panning or zooming the map lets you inspect wider regional airspace).</p>
+                    <p>You can anchor monitoring to:</p>
                     <ul>
-                        <li><strong>Physical Device Location:</strong> Continuously follows your GPS coordinates as you move.</li>
-                        <li><strong>Pinned Map Center:</strong> Locks the radar and alert zone to any fixed coordinate (such as your home, office, an airport observation deck, or a vacation spot).</li>
+                        <li><strong>Current Device Location:</strong> Uses standard <em>"While Using the App"</em> Location Services when the app is open.</li>
+                        <li><strong>Location Override / Selected Map Center:</strong> Pin monitoring to any airport, city, or custom coordinate worldwide (such as your home, an airport observation deck, or a destination terminal). Saved locations sync across your devices via iCloud.</li>
                     </ul>
                 </div>
             </details>
@@ -636,16 +660,15 @@
             <details class="faq-item">
                 <summary>How do 24/7 Cloud Background Push Notifications work?</summary>
                 <div class="answer">
-                    <p>Unlike standard apps that stop updating when sent to the background or locked, Inbounder features <strong>server-backed Apple Push Notification (APNs) dispatch</strong> powered by the Intellirush Cloud Backend:</p>
+                    <p>Inbounder delivers <strong>server-monitored Apple Push Notifications (APNs)</strong> powered by the Intellirush Cloud Backend without requiring continuous background GPS drain:</p>
                     <ol>
-                        <li>When you enable background alerts, Inbounder securely syncs your active geofence center and radius to the Intellirush backend.</li>
-                        <li>The Intellirush backend monitors live airspace around your coordinates 24/7.</li>
-                        <li>When an inbound aircraft breaches your radius or meets your notification criteria, our cloud server instantly dispatches an APNs push notification directly to your iPhone, iPad, or Mac.</li>
-                        <li>You receive an alert with the airline, flight number, and altitude without keeping the app open or draining your battery.</li>
+                        <li>When Background Alerts are enabled, Inbounder syncs your active monitored coordinate (or pinned Location Override), alert radius, and filter preferences to the Intellirush Cloud Backend.</li>
+                        <li>The backend evaluates live airspace around that zone 24/7.</li>
+                        <li>When a matching aircraft enters your radius, the server dispatches an APNs alert (or CPA Push-to-Start Live Activity) straight to your device—even when the app is closed.</li>
                     </ol>
                     <div class="callout tip">
                         <span class="callout-icon">⚡</span>
-                        <div>Background push notifications require Inbounder Pro and Notification permissions enabled in iOS/macOS Settings.</div>
+                        <div>24/7 Background Push Alerts on iPhone and iPad require the one-time <strong>Inbounder Pro</strong> unlock and Notification permissions enabled in Settings. On macOS, proximity notifications are included with <strong>Inbounder Pro</strong>.</div>
                     </div>
                 </div>
             </details>
@@ -653,12 +676,12 @@
             <details class="faq-item">
                 <summary>What are the Notification Filter options?</summary>
                 <div class="answer">
-                    <p>To ensure you only receive the alerts you care about, Inbounder offers granular notification filters:</p>
+                    <p>Fine-tune which flights trigger alerts:</p>
                     <ul>
-                        <li><strong>Radius Breach (Standard):</strong> Triggers an alert whenever any aircraft crosses inside your configured proximity circle.</li>
-                        <li><strong>Directly Overhead Only:</strong> Intelligently suppresses distant horizon traffic and alerts you <em>only</em> when an aircraft passes directly above you (steep elevation look-up angle &gt; 65°).</li>
-                        <li><strong>Quiet Hours:</strong> Silence notifications during designated overnight periods.</li>
-                        <li><strong>Filter Suppression:</strong> If you have active aircraft filters (e.g. only widebody jets or cargo), notifications will automatically suppress any flights not matching your criteria.</li>
+                        <li><strong>Radius Entry (Standard):</strong> Alerts once per flight when an aircraft enters your configured 5 km, 10 km, or 15 km radius.</li>
+                        <li><strong>Directly Overhead Only:</strong> Suppresses low-horizon traffic and alerts <em>only</em> when an aircraft reaches a high overhead look-up elevation angle (<strong>&ge; 45°</strong>).</li>
+                        <li><strong>Active Filter Matching:</strong> Any active category, airline, aircraft model, route, altitude, speed, or squawk filter automatically applies to both foreground and cloud push alerts.</li>
+                        <li><strong>System Focus &amp; Do Not Disturb:</strong> Inbounder respects your iOS, iPadOS, and macOS Focus schedules for overnight or quiet periods.</li>
                     </ul>
                 </div>
             </details>
@@ -668,27 +691,27 @@
         <section id="filters">
             <div class="section-header">
                 <div class="section-icon">🔍</div>
-                <h2>Airspace Filters & Spotter Tools</h2>
+                <h2>Airspace Filters &amp; Spotter Tools</h2>
             </div>
 
             <details class="faq-item">
-                <summary>How do Aircraft & Airspace Filters work?</summary>
+                <summary>How do Aircraft &amp; Airspace Filters work?</summary>
                 <div class="answer">
-                    <p>Tap the <strong>Filter</strong> icon in the radar HUD to open multi-parameter filtering:</p>
+                    <p>Tap the <strong>Filter</strong> button in the toolbar to combine multi-parameter airspace filters (included free for all users):</p>
                     <ul>
-                        <li><strong>Aircraft Model:</strong> Filter by specific ICAO type codes (e.g. <code>A388</code> for Airbus A380, <code>B77W</code> for Boeing 777-300ER, <code>B738</code> for 737-800).</li>
-                        <li><strong>Carrier / Airline:</strong> Show only specific operators (e.g. FedEx, United, Delta, British Airways).</li>
-                        <li><strong>Airports (Origin / Destination):</strong> Filter flights departing from or arriving at specific airports by 3-letter IATA code (e.g. <code>JFK</code>, <code>LHR</code>, <code>LAX</code>).</li>
-                        <li><strong>Altitude Range:</strong> Filter by minimum and maximum cruising altitude (e.g., isolate low-altitude approaches below 5,000 ft or high-altitude overflights above 30,000 ft).</li>
-                        <li><strong>Special Squawk Codes:</strong> Highlight emergency transponder codes (7700 General Emergency, 7600 Radio Loss, 7500 Unlawful Interference).</li>
+                        <li><strong>Category &amp; Ground Filter:</strong> Isolate Passenger, Cargo, Military, Emergency, or Helicopter traffic, and optionally hide landed/grounded aircraft.</li>
+                        <li><strong>Aircraft Type:</strong> Filter by ICAO type designators (e.g. <code>A388</code>, <code>B77W</code>, <code>B738</code>, <code>A359</code>).</li>
+                        <li><strong>Carrier / Airline:</strong> Show specific passenger or cargo operators.</li>
+                        <li><strong>Route (Origin / Destination):</strong> Filter flights departing from, arriving at, or matching specific airport IATA/ICAO codes (e.g. <code>YYZ</code>, <code>SFO</code>, <code>JFK</code>, <code>LHR</code>).</li>
+                        <li><strong>Altitude, Speed &amp; Squawk:</strong> Isolate low/mid/high altitude bands, custom altitude ranges, speed bands, or emergency transponder squawks (<code>7700</code>, <code>7600</code>, <code>7500</code>).</li>
                     </ul>
                 </div>
             </details>
 
             <details class="faq-item">
-                <summary>Can I export spotter flight logs?</summary>
+                <summary>Can I export spotter flight logs on macOS?</summary>
                 <div class="answer">
-                    <p>Yes! Aviation spotters can export aircraft observation logs directly from the app. You can export complete flight telemetry and observation histories in structured <strong>JSON</strong> or <strong>CSV</strong> formats to iCloud Drive, Files, or share via AirDrop.</p>
+                    <p>Yes. In <strong>Inbounder Pro on macOS</strong>, aviation spotters can export active radar traffic snapshots and telemetry directly to disk in structured <strong>CSV</strong> or <strong>JSON</strong> formats via the standard macOS Save panel.</p>
                 </div>
             </details>
         </section>
@@ -697,45 +720,33 @@
         <section id="settings">
             <div class="section-header">
                 <div class="section-icon">⚙️</div>
-                <h2>Settings, macOS Features & Preferences</h2>
+                <h2>Settings, macOS Features &amp; Preferences</h2>
             </div>
 
             <details class="faq-item">
-                <summary>Can Inbounder run in the macOS Menu Bar and launch at startup?</summary>
+                <summary>Can Inbounder Pro run in the macOS Menu Bar and launch at startup?</summary>
                 <div class="answer">
-                    <p>Yes. On macOS, Inbounder can operate as a full desktop app or run discreetly in your <strong>Menu Bar</strong>:</p>
+                    <p>Yes. On macOS, <strong>Inbounder Pro</strong> works as both a full resizable desktop radar window and a lightweight <strong>Menu Bar</strong> companion:</p>
                     <ul>
-                        <li><strong>Menu Bar Popover:</strong> Click the airplane icon in the menu bar to view active inbound flights, live distance readouts, and quick settings without occupying your Dock or main desktop.</li>
-                        <li><strong>Launch at Startup:</strong> Enable <em>"Launch at Startup"</em> in Settings so Inbounder automatically begins monitoring airspace whenever you boot your Mac.</li>
+                        <li><strong>Menu Bar Quick-Radar &amp; CPA Countdown:</strong> Click the airplane icon in your Mac's menu bar to inspect nearby flights, live distances, and active Closest Point of Approach countdowns at a glance.</li>
+                        <li><strong>Launch at Startup:</strong> Enable <em>"Launch at Startup"</em> in Settings so Inbounder Pro starts monitoring automatically when you log in to your Mac.</li>
                     </ul>
                 </div>
             </details>
 
             <details class="faq-item">
-                <summary>What is the "Keep Screen On" (Screen Awake) feature?</summary>
+                <summary>What is the "Keep Screen Alive" feature?</summary>
                 <div class="answer">
-                    <p>The <strong>Keep Screen On</strong> setting overrides system display sleep timeouts. This prevents your iPhone, iPad, or Mac screen from dimming or sleeping while Inbounder is open — ideal when using your device as a dedicated tabletop radar display or cockpit side-monitor.</p>
+                    <p>Enabling <strong>Keep Screen Alive</strong> in Settings prevents your iPhone, iPad, or Mac display from dimming or sleeping while Inbounder's radar window is visible—ideal for tabletop radar setups. To protect your device, Inbounder automatically releases display-awake assertions when Low Power Mode is active or when battery charge is critically low while unplugged.</p>
                 </div>
             </details>
 
             <details class="faq-item">
-                <summary>How does the Dynamic App Icon & Badge work?</summary>
+                <summary>Can I customize appearance, glass styling, and units?</summary>
                 <div class="answer">
-                    <p>On macOS and iOS, Inbounder dynamically adjusts its appearance:</p>
                     <ul>
-                        <li><strong>Light & Dark Mode Adaptation:</strong> The icon automatically aligns with your system theme or selected preference (Light, Dark, or Accent).</li>
-                        <li><strong>Active Inbound Badge:</strong> Displays an active numerical badge or notification dot indicating the exact number of aircraft currently inside your alert zone.</li>
-                    </ul>
-                </div>
-            </details>
-
-            <details class="faq-item">
-                <summary>Can I switch between Imperial and Metric units?</summary>
-                <div class="answer">
-                    <p>Yes. In the Settings sheet, toggle the <strong>Unit System</strong> between:</p>
-                    <ul>
-                        <li><strong>Imperial:</strong> Distances in Miles (mi), Altitudes in Feet (ft), and Speeds in Knots (kts) or MPH.</li>
-                        <li><strong>Metric:</strong> Distances in Kilometers (km), Altitudes in Meters (m), and Speeds in Kilometers per hour (km/h).</li>
+                        <li><strong>Theme &amp; App Icon:</strong> Follow system Light/Dark Mode automatically or choose your preferred appearance and dock icon style on macOS, plus adjustable interface material intensity.</li>
+                        <li><strong>Imperial &amp; Metric Units:</strong> Switch anytime between <strong>Imperial</strong> (miles, feet, mph/kts) and <strong>Metric</strong> (kilometers, meters, km/h) across the app, widgets, Live Activities, and Apple Watch.</li>
                     </ul>
                 </div>
             </details>
@@ -745,62 +756,83 @@
         <section id="pro">
             <div class="section-header">
                 <div class="section-icon">💎</div>
-                <h2>Inbounder Pro Subscriptions</h2>
+                <h2>Inbounder Pro — One-Time Lifetime Unlock</h2>
             </div>
 
-            <details class="faq-item">
+            <details class="faq-item" open>
                 <summary>What is included in Inbounder Pro?</summary>
                 <div class="answer">
-                    <p>Inbounder Pro unlocks the complete power of the Intellirush Cloud ecosystem:</p>
+                    <p>On iPhone and iPad, <strong>Inbounder Pro</strong> is a <strong>one-time in-app purchase (Pay Once, Keep Forever — never a recurring subscription)</strong>. On macOS, <strong>Inbounder Pro</strong> includes the complete ad-free desktop and Menu Bar feature set out of the box.</p>
                     <div class="table-responsive">
                         <table>
                             <thead>
                                 <tr>
                                     <th>Feature</th>
-                                    <th>Standard (Free)</th>
-                                    <th>Inbounder Pro <span class="pill-tag pro">PRO</span></th>
+                                    <th>Inbounder Free (iOS/iPadOS)</th>
+                                    <th>Inbounder Pro <span class="pill-tag pro">ONE-TIME UNLOCK</span></th>
+                                    <th>Inbounder Pro (macOS)</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td><strong>Live Vector Radar</strong></td>
+                                    <td><strong>Live MapKit Vector Radar &amp; Telemetry</strong></td>
                                     <td>Included</td>
-                                    <td>Included (Priority Low-Latency)</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Intellirush Cloud ADS-B Feed</strong></td>
-                                    <td>Included (No API key needed)</td>
-                                    <td>Included (Priority cluster)</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Horizon Look-Up Perspective</strong></td>
                                     <td>Included</td>
                                     <td>Included</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>24/7 Cloud Background Push Alerts</strong></td>
-                                    <td>Foreground only</td>
-                                    <td><strong>Full Background APNs Alerts</strong></td>
+                                    <td><strong>Horizon Look-Up Gauge &amp; Overhead Compass</strong></td>
+                                    <td>Included</td>
+                                    <td>Included</td>
+                                    <td>Included</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Directly Overhead Elevation Filter</strong></td>
-                                    <td>Radius only</td>
-                                    <td><strong>Zenith / Overhead Look-up</strong></td>
+                                    <td><strong>Multi-Criteria Airspace Filters</strong></td>
+                                    <td>Included (All filters)</td>
+                                    <td>Included (All filters)</td>
+                                    <td>Included (All filters)</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Advanced Aircraft Model & Route Filters</strong></td>
-                                    <td>Basic</td>
-                                    <td><strong>Unlimited Multi-Filter</strong></td>
+                                    <td><strong>Widgets, Apple Watch &amp; CarPlay</strong></td>
+                                    <td>Included</td>
+                                    <td>Included (+ Follow in CarPlay)</td>
+                                    <td>Desktop Widgets + Menu Bar</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Ad-Free Experience</strong></td>
-                                    <td>Supported by native ads</td>
+                                    <td><strong>Ad-Free Map Experience</strong></td>
+                                    <td>Compact native ad card</td>
+                                    <td><strong>100% Ad-Free</strong></td>
                                     <td><strong>100% Ad-Free</strong></td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Family Sharing</strong></td>
+                                    <td><strong>24/7 Cloud Background Push Alerts</strong></td>
+                                    <td>Foreground alerts</td>
+                                    <td><strong>24/7 Cloud APNs Alerts</strong></td>
+                                    <td><strong>Included</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Follow Flight Camera &amp; Live Activity</strong></td>
                                     <td>—</td>
-                                    <td><strong>Supported (Up to 5 family members)</strong></td>
+                                    <td><strong>Unlocked (Lock Screen &amp; Dynamic Island)</strong></td>
+                                    <td><strong>Follow Camera Included</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>3D Closest Approach (CPA) Live Activities</strong></td>
+                                    <td>CPA Home/Lock Widgets</td>
+                                    <td><strong>Push-to-Start CPA Live Activities</strong></td>
+                                    <td><strong>Menu Bar CPA &amp; Widgets</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Airspace Replay (Historical Playback)</strong></td>
+                                    <td>—</td>
+                                    <td><strong>Unlocked</strong></td>
+                                    <td><strong>Included</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Billing &amp; Apple Family Sharing</strong></td>
+                                    <td>Free</td>
+                                    <td><strong>Pay Once, Keep Forever (Family Sharing supported)</strong></td>
+                                    <td><strong>No In-App Purchases</strong></td>
                                 </tr>
                             </tbody>
                         </table>
@@ -809,12 +841,12 @@
             </details>
 
             <details class="faq-item">
-                <summary>How do I restore my purchase or manage my subscription?</summary>
+                <summary>Is Inbounder Pro a subscription? How do I restore my purchase?</summary>
                 <div class="answer">
-                    <p>Inbounder uses Apple's native StoreKit 2 architecture:</p>
+                    <p><strong>No — Inbounder Pro is not a subscription.</strong> There are no monthly or annual charges, and nothing to cancel.</p>
                     <ul>
-                        <li><strong>Restore Purchases:</strong> In the Inbounder Settings or Pro upgrade sheet, tap <strong>"Restore Purchases"</strong> to instantly sync your subscription across all your iPhones, iPads, and Macs signed in with the same Apple ID.</li>
-                        <li><strong>Manage Subscription:</strong> You can cancel or change your plan at any time through your device's <em>Settings &gt; [Your Name] &gt; Subscriptions</em>.</li>
+                        <li><strong>One-Time Purchase:</strong> A single StoreKit 2 purchase on iPhone or iPad unlocks Inbounder Pro permanently for your Apple Account and supports <strong>Apple Family Sharing</strong>.</li>
+                        <li><strong>Restore Purchases:</strong> When setting up a new iPhone or iPad signed into the same Apple Account, open Inbounder's <em>Settings</em> (or the Inbounder Pro sheet) and tap <strong>"Restore Purchases"</strong> to sync your lifetime unlock immediately.</li>
                     </ul>
                 </div>
             </details>
@@ -824,40 +856,39 @@
         <section id="troubleshooting">
             <div class="section-header">
                 <div class="section-icon">🛠️</div>
-                <h2>Troubleshooting & Diagnostics</h2>
+                <h2>Troubleshooting &amp; Diagnostics</h2>
             </div>
 
             <details class="faq-item">
                 <summary>Why am I not seeing any flights on the radar?</summary>
                 <div class="answer">
-                    <p>If the radar is empty or not showing aircraft:</p>
+                    <p>If the map appears empty:</p>
                     <ol>
-                        <li><strong>Check Auto Refresh:</strong> Verify that <em>Tracking / Auto Refresh</em> is toggled ON in the top status bar.</li>
-                        <li><strong>Verify Location Permissions:</strong> Check that Location Services are set to <em>"While Using the App"</em> (or <em>"Always"</em> for background geofencing) in <em>iOS/macOS Settings &gt; Privacy & Security &gt; Location Services &gt; Inbounder</em>.</li>
-                        <li><strong>Check Active Airspace Filters:</strong> If you have model, airline, or altitude filters enabled, they may be hiding current flights. Tap the Filter button and tap <em>"Reset Filters"</em>.</li>
-                        <li><strong>Expand Alert Radius or Zoom Out:</strong> In rural or sparse airspace, there may simply be no aircraft directly within a small 5–10 km radius. Increase your radius to 30–50 km to inspect approaching traffic.</li>
-                        <li><strong>Backend Status Indicator:</strong> In the status menu, verify that the Intellirush Cloud indicator is green (Operational).</li>
+                        <li><strong>Check Location Selection or Permissions:</strong> Ensure Location Services are set to <em>"While Using the App"</em> in <em>Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Inbounder</em>—or tap the <strong>Location pill</strong> in the toolbar to select any airport or city worldwide without enabling GPS.</li>
+                        <li><strong>Check Active Airspace Filters:</strong> Restrictive airline, aircraft type, route, or altitude filters may be hiding nearby flights. Open <strong>Filter</strong> and tap <em>"Reset"</em>.</li>
+                        <li><strong>Zoom Out or Increase Notification Radius:</strong> In quieter airspace, zoom out on the radar map or switch your Notification Radius to <strong>15 km (9 mi)</strong> in Settings.</li>
+                        <li><strong>Check Network &amp; Service Status:</strong> Open Settings to verify your connection and the Intellirush Cloud API status indicator.</li>
                     </ol>
                 </div>
             </details>
 
             <details class="faq-item">
-                <summary>Why am I not receiving background notifications on iOS?</summary>
+                <summary>Why am I not receiving background push alerts or CPA Live Activities on iOS?</summary>
                 <div class="answer">
-                    <p>To receive push alerts when the app is in the background or screen is locked:</p>
+                    <p>To receive alerts or automatic Closest Approach countdowns while Inbounder is closed or your iPhone is locked:</p>
                     <ul>
-                        <li>Ensure <strong>Notifications</strong> are allowed for Inbounder in <em>iOS Settings &gt; Notifications &gt; Inbounder &gt; Allow Notifications</em> (ensure Banners, Sounds, and Badges are turned on).</li>
-                        <li>Verify that <strong>Background Alerts</strong> is enabled in Inbounder's Settings tab.</li>
-                        <li>Confirm your device is connected to Wi-Fi or Cellular data so Apple's APNs service can deliver push payloads.</li>
-                        <li>Check that <em>Do Not Disturb</em> or a <em>Focus Mode</em> is not silencing notifications.</li>
+                        <li>Confirm <strong>Inbounder Pro</strong> is unlocked (tap <em>Restore Purchases</em> in Settings if reinstalling).</li>
+                        <li>Allow Notifications in <em>iOS Settings &gt; Notifications &gt; Inbounder</em> (with Banners/Alerts enabled).</li>
+                        <li>For Dynamic Island and Lock Screen countdowns, ensure <strong>Live Activities</strong> are enabled in <em>iOS Settings &gt; Apps &gt; Inbounder &gt; Live Activities</em> and toggled on under <em>Closest Point of Approach</em> in Inbounder's Settings.</li>
+                        <li>Note: Inbounder does <strong>not</strong> require <em>"Always"</em> Location permission—24/7 cloud alerts monitor your last synced coordinate or pinned Location Override server-side.</li>
                     </ul>
                 </div>
             </details>
 
             <details class="faq-item">
-                <summary>Do I need to configure API keys or create an external account?</summary>
+                <summary>Do I need API keys or an account to use Inbounder?</summary>
                 <div class="answer">
-                    <p><strong>No!</strong> Intellirush Inbounder is ready to track immediately upon installation. All live flight telemetry, geofence monitoring, and spatial calculations are natively handled by the dedicated <strong>Intellirush Cloud Backend</strong>. There are no API keys to generate, no developer registrations, and no complex configurations required. Learn more at <a href="https://www.intellirush.com" target="_blank" rel="noopener">www.intellirush.com</a>.</p>
+                    <p><strong>No.</strong> Inbounder works immediately after installation with zero sign-up, zero personal account registration, and zero API keys required. Visit our <a href="https://support.intellirush.com/privacy">Privacy Policy</a> or <a href="https://www.intellirush.com" target="_blank" rel="noopener">www.intellirush.com</a> for more details.</p>
                 </div>
             </details>
         </section>
@@ -866,8 +897,9 @@
     <footer>
         <p>&copy; 2026 Intellirush. All rights reserved.</p>
         <p style="margin-top: 8px;">
-            <a href="https://www.intellirush.com" target="_blank" rel="noopener">www.intellirush.com</a> &bull; 
-            <a href="mailto:support@intellirush.com">support@intellirush.com</a> &bull; 
+            <a href="https://www.intellirush.com" target="_blank" rel="noopener">www.intellirush.com</a> &bull;
+            <a href="https://support.intellirush.com/privacy">Privacy Policy</a> &bull;
+            <a href="mailto:support@intellirush.com">support@intellirush.com</a> &bull;
             <a href="#overview">Back to Top</a>
         </p>
     </footer>
